@@ -4,12 +4,12 @@
         <title>GCT</title>
         <item>
             <title>1.0</title>
-            <pubDate>Mon, 07 Dec 2026 22:10:23 -0700</pubDate>
+            <pubDate>Tue, 08 Dec 2026 06:32:15 -0700</pubDate>
             <link>https://github.com/WelldoneStudioAI/gct-dist</link>
-            <sparkle:version>190</sparkle:version>
+            <sparkle:version>191</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/WelldoneStudioAI/gct-dist/releases/download/mac-v1.0b190/GCT.dmg" length="23755907" type="application/octet-stream" sparkle:edSignature="PFiZmYcrJNaJ02mvASqSzypGOWdgiOlh9T1CHxncMwzaAkR70J4P5RdmhpRhXxOVzgZrTb1la7/xC14Do1iWCw=="/>
+            <enclosure url="https://github.com/WelldoneStudioAI/gct-dist/releases/download/mac-v1.0b191/GCT.dmg" length="24829734" type="application/octet-stream" sparkle:edSignature="SVVfli2U00S6PzF52HteZOkSsmP4tKVRFFwAld8DQ4nOgXOnl8IoL2SS6gU5xlOIRAe04CuLkS8W9QvQePHYAg=="/>
         </item>
     </channel>
 </rss>
